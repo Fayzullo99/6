@@ -1,0 +1,14 @@
+{
+  "chain": [
+    {
+      "id": "block_genesis",
+      "previousHash": "0",
+      "payloadHash": "aeebad4a796fcc2e15dc4c6061b45ed9b373f26adfc798ca7d2d8cc58182718e",
+      "hash": "094ea2353747093d5265437eed61668b6d176d3486c1b2e469583cd372308863",
+      "createdAt": "2026-04-15T12:09:47.522Z",
+      "payload": {
+        "type": "GENESIS"
+      }
+    }
+  ]
+}
